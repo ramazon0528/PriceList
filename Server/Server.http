@@ -1,0 +1,20 @@
+@Server_HostAddress = http://localhost:5022
+POST  http://localhost:5022/api/product
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Фундук",
+  "weight": 0.1,
+  "price": 45,
+  "barcode": 43898457340985,
+  "categoryid" : 3
+}
+
+###
+
+GET http://localhost:5022/api/product
+
+###
+
+GET http://localhost:5022/api/category
