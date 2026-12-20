@@ -9,5 +9,5 @@ public interface IProductRepository
     Task DeleteAsync(int id);
     Task EditAsync(int id, Product newProduct);
     Task<ProductResult<Product>> GetProductsAsync(ProductFilter filter);
-    Task<Category> GetProductByIdAsync(int id);
+    Task<Product> GetProductByIdAsync(int id);
 }

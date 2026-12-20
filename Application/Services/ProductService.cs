@@ -45,4 +45,20 @@ public class ProductService
 
         await _repository.AddAsync(product);
     }
+
+    public async Task DeleteAsync(int id) => await _repository.DeleteAsync(id);
+
+    public async Task<ProductDto> GetProductByIdAsync(int id)
+    {
+        var product = await _repository.GetProductByIdAsync(id);
+
+        return new ProductDto
+        {
+            Name = product.Name,
+            Weight = product.Weight,
+            Price = product.Price,
+            Barcode = product.Barcode,
+            CategoryId = product.CategoryId,
+        };
+    }
 }

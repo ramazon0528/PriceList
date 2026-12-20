@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "koHAxv80nqw=",
+  "dgSpecHash": "ZCdnNooVRwY=",
   "success": true,
   "projectFilePath": "C:\\Users\\mrkol\\Desktop\\PriceList\\Domain\\Domain.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\mrkol\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.16\\microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\mrkol\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.16\\microsoft.windowsdesktop.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\mrkol\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.16\\microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512"
+  ],
   "logs": []
 }

@@ -85,3 +85,17 @@ C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\refint\Server.dll
 C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\Server.pdb
 C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\Server.genruntimeconfig.cache
 C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\ref\Server.dll
+C:\Users\mrkol\Desktop\PriceList\Server\bin\Debug\net10.0\Server.staticwebassets.runtime.json
+C:\Users\mrkol\Desktop\PriceList\Server\bin\Debug\net10.0\Server.runtimeconfig.dev.json
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\Server.sourcelink.json
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\compressed\xd0dgqjpt2-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\compressed\4r72tu9cuz-{0}-3mojqb5gfg-3mojqb5gfg.gz
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\compressed\migxt3nael-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\Users\mrkol\Desktop\PriceList\Server\obj\Debug\net10.0\compressed\xi2d92nttj-{0}-s4lgjzma9z-s4lgjzma9z.gz

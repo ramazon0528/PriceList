@@ -22,9 +22,12 @@ public class ProductRepository : IProductRepository
         await _context.SaveChangesAsync();
     }
 
-    public Task DeleteAsync(int id)
+    public async Task DeleteAsync(int id)
     {
-        throw new NotImplementedException();
+        var product = await GetProductByIdAsync(id);
+
+        _context.Products.Remove(product);
+        await _context.SaveChangesAsync();
     }
 
     public Task EditAsync(int id, Product newProduct)
@@ -32,9 +35,10 @@ public class ProductRepository : IProductRepository
         throw new NotImplementedException();
     }
 
-    public async Task<Category> GetProductByIdAsync(int id)
+    public async Task<Product> GetProductByIdAsync(int id)
     {
-        return await _context.Categories.FindAsync(id) ?? throw new Exception("Продукт не найден!");
+        return await _context.Products.FindAsync(id)
+            ?? throw new ArgumentNullException($"Продукт с id: {id} не существует!");
     }
 
     public async Task<ProductResult<Product>> GetProductsAsync(ProductFilter filter)
